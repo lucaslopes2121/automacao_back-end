@@ -1,0 +1,30 @@
+{
+  "name": "automacao-frontend-demoqa",
+  "version": "1.0.0",
+  "description": "Projeto de automação de testes front-end com Cypress para o site DemoQA",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:edge": "cypress run --browser edge",
+    "cy:run:smoke": "cypress run --spec 'cypress/e2e/smoke.cy.js'",
+    "cy:run:elements": "cypress run --spec 'cypress/e2e/elements.cy.js'",
+    "cy:run:forms": "cypress run --spec 'cypress/e2e/forms.cy.js'",
+    "test": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "e2e",
+    "demoqa",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.4.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "user": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "johndoe@example.com",
+    "age": "30",
+    "salary": "50000",
+    "department": "Engineering",
+    "mobile": "1234567890",
+    "currentAddress": "123 Main Street, City, State",
+    "permanentAddress": "456 Elm Street, City, State"
+  },
+  "textBox": {
+    "fullName": "John Doe",
+    "email": "johndoe@test.com",
+    "currentAddress": "Test Street 123",
+    "permanentAddress": "Permanent Street 456"
+  },
+  "registrationForm": {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "janesmith@test.com",
+    "gender": "Female",
+    "mobile": "9876543210",
+    "dateOfBirth": "15 January 2000",
+    "subjects": ["Maths", "English"],
+    "hobbies": ["Sports", "Reading"],
+    "picture": "example.jpg",
+    "currentAddress": "789 Oak Avenue",
+    "state": "NCR",
+    "city": "Delhi"
+  }
+}
